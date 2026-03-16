@@ -10,7 +10,7 @@ The objective of this task is to perform **data cleaning and exploratory data an
 
 ### 📁 Dataset
 
-The dataset used in this project is **`test.csv`**, which contains passenger information used for performing data cleaning and exploratory data analysis.
+The dataset used in this project is **https://github.com/nehaa225/PRODIGY_DS_02/blob/main/test.csv**, which contains passenger information used for performing data cleaning and exploratory data analysis.
 
 The dataset includes features such as:
 
